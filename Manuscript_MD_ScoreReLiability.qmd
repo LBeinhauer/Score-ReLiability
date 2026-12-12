@@ -1,7 +1,7 @@
 ---
 title: "Differences in score reliability do not explain meta-analytic heterogeneity in standardised effect sizes"
 bibliography: ReLiability_references.bib
-csl: styles/american-medical-association.csl
+csl: styles/apa-7th-edition.csl
 format: docx
 editor: 
   markdown: 
@@ -50,75 +50,40 @@ https://orcid.org/0000-0002-7185-9248
 Frank Renkewitz *University of Erfurt* ORCID:
 https://orcid.org/0000-0001-8072-6802
 
+All communications should be directed to the corresponding author: \
+Lukas J. Beinhauer \
+Nordhäuser Str. 63, 99089 Erfurt, DE \
+lukas.beinhauer@uni-erfurt.de
+
 #### Abstract
 
-Heterogeneity in standardised effect sizes, such as Cohen’s d, is
-informative because it is often interpreted as evidence that a
-phenomenon varies across contexts or populations. In research synthesis,
-one influential explanation for such variation is that it arises from
-differences in measurement precision across studies, implying that
-correcting effect sizes for attenuation due to score unreliability
-should reduce between-study variability. We reanalyse data on a wide
-range of phenomena from large-scale collaborative projects, including
-the ManyLabs studies, Registered Replication Reports, and the
-Psychological Science Accelerator. We apply conventional attenuation
-correction procedures and propose an alternative framework that treats
-standardised effect sizes as ratio variables to examine how differences
-in score reliability relate to heterogeneity. Across datasets,
-differences in score reliability are small and can not explain effect
-size heterogeneity, contrary to prevailing expectations. For most
-phenomena, attenuation correction procedures increased heterogeneity,
-rather than decreasing it. We attribute this to between-study
-differences in underlying score distributions that dominate the
-comparatively small variation in random measurement error. These
-findings imply that unreliability is unlikely to be a major driver of
-effect size heterogeneity for phenomena comparable to the ones
+Heterogeneity in standardised effect sizes, such as Cohen’s d, provides
+evidence that a phenomenon varies across contexts or populations. One
+influential methodological explanation for such variation is that it
+arises from differences in measurement precision across studies. Such an
+explanation implies that correcting effect sizes for attenuation due to
+score unreliability should reduce between-study variability. We
+reanalyse data on a wide range of phenomena from large-scale
+collaborative projects, including the ManyLabs studies, Registered
+Replication Reports, and the Psychological Science Accelerator. Applying
+conventional attenuation correction procedures we find that differences
+in score reliability are small across data sets and can not explain
+effect size heterogeneity. Contrary to prevailing claims in the
+methodological literature on research synthesis, rather than decreasing
+heterogeneity, attenuation correction procedures increased heterogeneity
+for most phenomena. Therefore, we propose an alternative framework that
+treats standardised effect sizes as ratio variables to better understand
+how differences in score reliability relate to heterogeneity. Based on
+this framework we identify conditions under which attenuation procedures
+will necessarily increase effect size heterogeneity. Our re-analyses
+imply that between-study differences in underlying true score variances
+dominate the comparatively small variation in random measurement error.
+Such findings suggest that unreliability is unlikely to be a major
+driver of effect size heterogeneity for phenomena comparable to the ones
 reanalysed here. More broadly, the results suggest that meta-analysts
 should not expect that effect size heterogeneity can be reduced or
-explained by controlling for differences in random measurement error.
-Our results call for greater attention to substantive sources of
-heterogeneity, such as sampling practices or population differences,
-when synthesising empirical research and interpreting heterogeneity in
-meta-analytic models across studies and disciplines.
+explained by controlling for differences in measurement precision. 
 
-#### Highlights
-
-##### What is already known?
-
--   Heterogeneity in standardised effect sizes is prevalent across most
-    phenomena in the social sciences.
-
--   Score reliability tends to differ, if the same instrument is
-    administered across different contexts, populations or timepoints.
-
--   Since score reliability affects standardised effect sizes, it seems
-    sensible, that differences in score reliability introduce
-    heterogeneity that can be corrected for.
-
-##### What is new?
-
--   We demonstrate that, contrary to expectations, differences in score
-    reliability do not serve as moderators for unexplained
-    heterogeneity.
-
--   Instead, we show that correcting for score reliability routinely
-    increases effect size heterogeneity.
-
--   Understanding standardised effect sizes as ratio variables, we show
-    under which circumstances a meta-analyst can expect that correcting
-    for score reliability can only increase effect size heterogeneity.
-
-##### Potential impact for RSM readers
-
--   We highlight the importance of considering differences in underlying
-    construct distribution as explanations for heterogeneity in both
-    score reliability and standardised effect sizes, instead of
-    differences in random measurement error.
-
--   The discussion clears popular misconceptions for how score
-    reliability affects effect size heterogeneity and what meta-analysts
-    can expect, if they use an attenuation correction to correct for
-    differences in random measurement error.
 
 ## Introduction
 
@@ -1287,7 +1252,63 @@ unwarranted heterogeneity. In the current state of Psychology,
 meta-analysts should not expect that correcting ES for score reliability
 will actually explain heterogeneity identified.
 
-### Data Availability
+#### Declarations
+
+##### Funding statement
+
+The work underpinning this text was funded by the German Research
+Foundation (Deutsche Forschungsgesellschaft (DFG)) within the priority
+programme ( Schwerpunktprogramm) META-REP (SPP 2317) under project
+number RE 2762/3-1.
+
+##### Conflicts of interest/Competing interests
+
+The authors declare no conflicts of interest or competing interests.
+
+##### Ethics approval
+
+Not applicable.
+
+##### Consent to participate
+
+Not applicable.
+
+##### Consent for publication
+
+Not applicable.
+
+##### Availability of data and materials
+
+Links to the original reposity are openly available on the osf at
+[osf.io/yuas9](https://osf.io/yuas9/), 10.17605/OSF.IO/YUAS9.
+
+##### Code availability
+
+The R scripts to automatically access the data and reproduce the
+analyses underlying the findings of this paper are openly available on
+the OSF at [osf.io/yuas9](https://osf.io/yuas9/), 10.17605/OSF.IO/YUAS9.
+
+##### Author's contributions
+
+All authors meet the criteria for authorship. The specific contributions
+are described below using the CRediT taxonomy (https://credit.niso.org):
+
+Conceptualization: Lukas J. Beinhauer, Frank Renkewitz \
+Data curation: Lukas J. Beinhauer, Jens H. Fünderich \
+Formal Analysis: Lukas J. Beinhauer \
+Funding acquisition: Frank Renkewitz \
+Investigation: Lukas J. Beinhauer \
+Methodology: Lukas J. Beinhauer \
+Project Administration: Lukas J. Beinhauer \
+Resources: Frank Renkewitz \
+Software: Lukas J. Beinhauer, Jens H. Fünderich \
+Supervision: Frank Renkewitz \
+Validation: Jens H. Fünderich \
+Visualisation: Lukas J. Beinhauer \
+Writing – original draft: Lukas J. Beinhauer \
+Writing – review & editing: Frank Renkewitz, Jens H. Fünderich
+
+#### Open Practices Statement
 
 The scripts to automatically access the data and reproduce the analyses
 underlying the findings of this paper are openly available on the OSF at
